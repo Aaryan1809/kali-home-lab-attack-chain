@@ -1,0 +1,14 @@
+# Never commit captured loot or working artifacts
+*.log
+*.pcap
+*.pcapng
+hash.txt
+hashes.txt
+*.potfile
+loot/
+captures/
+responder-logs/
+data/logs/
+data/uploads/
+*.hccapx
+*.22000
